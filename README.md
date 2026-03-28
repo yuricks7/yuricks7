@@ -18,6 +18,16 @@
   </a>
 </p>
 
+## Stats
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuricks7&theme=gruvbox)
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuricks7&theme=gruvbox)
+![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yuricks7&theme=gruvbox)
+![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuricks7&theme=gruvbox)
+![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yuricks7&theme=gruvbox&utcOffset=9)
+
+## Trophy
+![trophy](https://github-profile-trophy.vercel.app/?username=yuricks7&theme=gruvbox)
+
 <!--
 **yuricks7/yuricks7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
